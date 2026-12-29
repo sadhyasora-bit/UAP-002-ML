@@ -1,4 +1,4 @@
-```markdown
+
 # Dashboard Prediksi Kelulusan Mahasiswa — Institut Buatan Safwa
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://institut-buatan-safwa.streamlit.app/)
@@ -19,13 +19,13 @@ Aplikasi web ini dikembangkan untuk:
 * **Processed Data (Google Drive):** [Folder Data & Artefak Proses](https://drive.google.com/drive/folders/17jsQoMqCp2ji3K4fuF7oY1hRdj6TbJDx?usp=drive_link)
 * **GitHub Repository:** [https://github.com/sadhyasora-bit/UAP-002-ML](https://github.com/sadhyasora-bit/UAP-002-ML)
 
----
+
 
 ## 2. Installation Steps
 1. **Clone repositori:**
-   ```bash
-   git clone [https://github.com/sadhyasora-bit/UAP-002-ML.git](https://github.com/sadhyasora-bit/UAP-002-ML.git)
-   cd UAP-002-ML
+```bash
+git clone [https://github.com/sadhyasora-bit/UAP-002-ML.git](https://github.com/sadhyasora-bit/UAP-002-ML.git)
+cd UAP-002-ML
 
 ```
 
