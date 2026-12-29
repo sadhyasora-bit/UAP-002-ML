@@ -1,5 +1,3 @@
-Ini versi **`README.md`** yang sudah disusun **persis mengikuti urutan 5 poin wajib** pada modul **UAP - ML**:
-
 ```markdown
 # Dashboard Prediksi Kelulusan Mahasiswa — Institut Buatan Safwa
 
