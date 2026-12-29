@@ -2,9 +2,11 @@
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://institut-buatan-safwa.streamlit.app/)
 
-## 🔗 Live Demo
-Aplikasi web dapat diakses secara publik melalui tautan berikut:  
-👉 **[https://institut-buatan-safwa.streamlit.app/](https://institut-buatan-safwa.streamlit.app/)**
+## 🔗 Tautan Penting
+* **Live Demo (Streamlit):** [https://institut-buatan-safwa.streamlit.app/](https://institut-buatan-safwa.streamlit.app/)
+* **Repositori GitHub:** [https://github.com/sadhyasora-bit/UAP-002-ML](https://github.com/sadhyasora-bit/UAP-002-ML)
+* **Dataset Asli (Kaggle):** [Students Academic Performance](https://www.kaggle.com/datasets/sharmajicoder/students-academic-performance)
+* **Data Proses (Google Drive):** [Folder Data & Artefak Proses](https://drive.google.com/drive/folders/17jsQoMqCp2ji3K4fuF7oY1hRdj6TbJDx?usp=drive_link)
 
 ---
 
@@ -27,7 +29,8 @@ Proyek ini bertujuan untuk membangun aplikasi web berbasis *Machine Learning* da
 Proyek ini menggunakan dataset tabular **`student_performance_75k.csv`** yang memenuhi kriteria modul (minimal 50.000 data dan 12 kolom):
 * **Jumlah Data:** 75.000 baris (*stratified split* 80:20 — 60.000 data latih, 15.000 data uji)
 * **Jumlah Fitur:** 13 fitur input (akademik & non-akademik)
-* **Sumber Dataset:** *(Isi tautan sumber asli dataset di sini, misalnya Kaggle / UCI Machine Learning Repository)*
+* **Sumber Dataset Asli:** [Kaggle — Students Academic Performance](https://www.kaggle.com/datasets/sharmajicoder/students-academic-performance)
+* **Arsip Data Proses:** [Google Drive](https://drive.google.com/drive/folders/17jsQoMqCp2ji3K4fuF7oY1hRdj6TbJDx?usp=drive_link)
 
 ### Daftar Fitur
 | Kategori | Fitur | Keterangan |
@@ -47,7 +50,7 @@ Proyek ini menggunakan dataset tabular **`student_performance_75k.csv`** yang me
 ## 3. Struktur Direktori
 
 ```text
-uap-002-ml/
+UAP-002-ML/
 ├── app.py                        # Kode utama aplikasi Streamlit
 ├── requirements.txt              # Daftar dependensi Python
 ├── README.md                     # Dokumentasi proyek
